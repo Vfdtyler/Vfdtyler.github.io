@@ -10,15 +10,15 @@ minima:
     - title: Letterboxd
       icon: letterboxd
       url: https://letterboxd.com/Vfdtyler/
+    - title: Threads
+      icon: threads
+      url: https://www.threads.com/@vfdtyler
     - title: Bluesky
       icon: bluesky
       url: https://bsky.app/profile/tylerevans.xyz
     - title: TikTok
       icon: tiktok
       url: https://www.tiktok.com/@vfdtyler
-    - title: Threads
-      icon: threads
-      url: https://www.threads.com/@vfdtyler
     - title: GitHub
       icon: github
       url: https://github.com/Vfdtyler
